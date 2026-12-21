@@ -14,6 +14,7 @@ lerna-debug.log*
 
 .cache
 
+.env
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 
@@ -101,9 +102,11 @@ web_modules/
 
 # dotenv environment variable files
 
+.env
 .env.development.local
 .env.test.local
 .env.production.local
+.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 
@@ -172,6 +175,6 @@ dist
 
 # Finder (MacOS) folder config
 .DS_Store
+.env
 
-db.json
-config.bat
+db.json 
